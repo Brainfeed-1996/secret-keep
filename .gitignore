@@ -1,0 +1,9 @@
+.secrets/
+backend/bin/
+frontend/dist/
+frontend/node_modules/
+.env
+.env.local
+*.db
+*.sqlite
+*.log
